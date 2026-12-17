@@ -25,12 +25,104 @@ Sur une RX 7900 XTX (architecture RDNA 3), le jeu démarre, compile tous ses sha
 
 Démarrage rapide
 
-1. Télécharger vodka-rdna-win64.zip depuis la dernière version disponible (https://github.com/VGLALALA/vodka-rdna/releases) et extraire son contenu dans un dossier dédié, situé en dehors du dossier du jeu.Pour vérifier le téléchargement, comparer le résultat de la commande suivante avec le fichier SHA256SUMS.txt de la même version :
+Extension expérimentale : Vodka RDNA – XeFG ×4 / ×6
+Présentation
+
+Cet outil n'est PAS un launcher et ne remplace absolument pas Vodka RDNA.
+
+Il s'agit d'un utilitaire indépendant conçu pour modifier une installation existante de Vodka RDNA afin d'y ajouter un profil OptiScaler avec MFG Unlocker et XeFG.
+
+Il automatise l'installation des fichiers nécessaires, configure les paramètres du jeu et d'OptiScaler, sauvegarde les fichiers originaux et permet de restaurer l'installation initiale.
+
+Installation
+
+1. Télécharger Vodka RDNA
+
+Récupérez les fichiers sources de Vodka RDNA depuis le dépôt officiel :
+
+https://github.com/VGLALALA/vodka-rdna/
+
+Ce dépôt contient le code source du projet et ne constitue pas un paquet Windows prêt à installer. Ne téléchargez pas son code source pour tenter de l'utiliser directement.
+
+2. Configurer Vodka RDNA
+
+Lancez votre installation fonctionnelle de Vodka RDNA et configurez votre jeu.
+
+Vérifiez que les composants AMD FidelityFX sont installés.
+
+Fermez ensuite complètement Vodka RDNA.
+
+3. Télécharger l'outil XeFG
+
+Rendez-vous sur la page des versions :
+
+https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
+
+Téléchargez l'archive :
+
+Vodka-RDNA-XeFG-x4-FR-EN.zip
+
+Extrayez-la dans un dossier indépendant, en dehors du dossier du jeu et de celui de Vodka RDNA.
+
+4. Installer le profil
+
+Lancez :
+
+Vodka-RDNA-x4.exe
+
+L'utilitaire recherche la configuration existante de Vodka RDNA.
+
+Vérifiez que le bon dossier est sélectionné, puis cliquez sur Installer ×4.
+
+L'utilitaire installe et configure automatiquement les fichiers nécessaires.
+
+5. Utilisation
+
+Conservez le Frame Generation AMD FSR en ×2 dans Vodka RDNA.
+
+OptiScaler transmet ensuite la demande de génération d'images à XeFG.
+
+Après avoir lancé une partie, revenez dans l'utilitaire et cliquez sur Vérifier pour consulter les journaux et contrôler si XeFG ×4 a bien été activé.
+
+Restauration
+
+L'installation effectue des sauvegardes des fichiers concernés.
+
+Pour revenir à la configuration précédente :
+
+Fermez le jeu et Vodka RDNA.
+Ouvrez l'utilitaire.
+Cliquez sur Restaurer.
+
+Les fichiers originaux sont restaurés lorsque leur état correspond aux contrôles de sauvegarde.
+
+Informations importantes
+Windows 10/11 x64.
+DirectX 12.
+GPU AMD Radeon.
+OptiScaler 10.0.0-pre1.
+MFG Unlocker 1.7.3.
+Profil expérimental non signé.
+Utilisation réservée au solo hors ligne.
+
+En cas de plantage du jeu ou de réinitialisation du pilote graphique, désactivez la génération d'images dans Vodka RDNA.
+
+Important : ce projet ne distribue pas un nouveau launcher. Il complète une installation existante de Vodka RDNA à l'aide d'un utilitaire indépendant d'installation et de configuration.
+
+Téléchargements et projet
+Vodka RDNA : https://github.com/VGLALALA/vodka-rdna/
+Vodka RDNA XeFG ×4 / ×6 : https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
+
+Cette extension est indépendante du lanceur principal et conserve le fonctionnement normal de Vodka RDNA en dehors du profil expérimental installé.
+
+https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
+
+releases) et extraire son contenu dans un dossier dédié, situé en dehors du dossier du jeu.Pour vérifier le téléchargement, comparer le résultat de la commande suivante avec le fichier SHA256SUMS.txt de la même version :
    powershell
 Get-FileHash -Algorithm SHA256 .\vodka-rdna-win64.zip
 
-2. Mettre à jour le pilote AMD avec Adrenalin si celui-ci est ancien.
-3. Lancer vodka-launcher.exe, indiquer le dossier du jeu, laisser télécharger les composants nécessaires, puis cliquer sur Play.Utiliser FSR et non les options DLSS.
+ Mettre à jour le pilote AMD avec Adrenalin si celui-ci est ancien.
+Lancer vodka-launcher.exe, indiquer le dossier du jeu, laisser télécharger les composants nécessaires, puis cliquer sur Play.Utiliser FSR et non les options DLSS.
    Pour démarrer depuis la ligne de commande, ouvrir PowerShell dans le dossier extrait, puis exécuter :
    powershell
 powershell -ExecutionPolicy Bypass -File .\play.ps1 -Game 'D:\Games\VotreDossierDeJeu'
