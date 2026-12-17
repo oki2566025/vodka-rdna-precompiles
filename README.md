@@ -1,6 +1,4 @@
-Écriture
-
-vodka-rdna
+vodka-rdna-precompiles
 
 ![Discord](https://img.shields.io/badge/Discord-rejoindre-5865F2?logo=discord&logoColor=white) (https://discord.gg/UbvZsSkxz)
 
