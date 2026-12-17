@@ -36,11 +36,10 @@ Installation
 
 1. Télécharger Vodka RDNA
 
-Récupérez les fichiers sources de Vodka RDNA depuis le dépôt officiel :
+sources dépôt officiel :
 
 https://github.com/VGLALALA/vodka-rdna/
 
-Ce dépôt contient le code source du projet et ne constitue pas un paquet Windows prêt à installer. Ne téléchargez pas son code source pour tenter de l'utiliser directement.
 
 2. Configurer Vodka RDNA
 
