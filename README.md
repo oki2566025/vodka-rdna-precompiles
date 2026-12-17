@@ -40,7 +40,6 @@ sources dépôt officiel :
 
 https://github.com/VGLALALA/vodka-rdna/
 
-
 2. Configurer Vodka RDNA
 
 Lancez votre installation fonctionnelle de Vodka RDNA et configurez votre jeu.
