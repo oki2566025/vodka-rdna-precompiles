@@ -155,20 +155,6 @@ Sur AMD, utiliser FSR. Les options DLSS nécessitent une carte NVIDIA.
 
 Le lanceur et play.ps1 partagent les mêmes emplacements pour les sauvegardes et les paramètres :
 
-text
-
-%APPDATA%\app.vglalala.vodka-rdna\data
-
-
-Ou un dossier data à côté du fichier exécutable du jeu, s'il existe.
-
-Les caches sont stockés ici :
-
-text
-
-%APPDATA%\app.vglalala.vodka-rdna\cache
-
-
 En cas de problème, ouvrir un ticket (https://github.com/VGLALALA/vodka-rdna/issues) en indiquant le modèle de la carte graphique, la version du pilote et le fichier crashes.log présent dans le dossier du jeu, sous le répertoire data.
 
 Communauté
