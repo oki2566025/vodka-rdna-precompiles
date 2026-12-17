@@ -28,8 +28,6 @@ Démarrage rapide
 Extension expérimentale : Vodka RDNA – XeFG ×4 / ×6
 Présentation
 
-Cet outil n'est PAS un launcher et ne remplace absolument pas Vodka RDNA.
-
 Il s'agit d'un utilitaire indépendant conçu pour modifier une installation existante de Vodka RDNA afin d'y ajouter un profil OptiScaler avec MFG Unlocker et XeFG.
 
 Il automatise l'installation des fichiers nécessaires, configure les paramètres du jeu et d'OptiScaler, sauvegarde les fichiers originaux et permet de restaurer l'installation initiale.
