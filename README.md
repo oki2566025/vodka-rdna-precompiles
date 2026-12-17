@@ -2,6 +2,8 @@ vodka-rdna-precompiles
 
 ![Discord](https://img.shields.io/badge/Discord-rejoindre-5865F2?logo=discord&logoColor=white) (https://discord.gg/UbvZsSkxz)
 
+<img src="https://image.noelshack.com/fichiers/2026/51/4/1797537477-2026-12-17-20h56-05.png">
+
 Français
 
 VODKA adapté pour fonctionner sur les cartes graphiques AMD Radeon.
