@@ -32,23 +32,27 @@ Il s'agit d'un utilitaire indépendant conçu pour modifier une installation exi
 
 Il automatise l'installation des fichiers nécessaires, configure les paramètres du jeu et d'OptiScaler, sauvegarde les fichiers originaux et permet de restaurer l'installation initiale.
 
-Installation
+## Installation
 
-1. Télécharger Vodka RDNA
+### 1. Vodka RDNA – Sources et intégration
 
-sources dépôt officiel :
+Le code source de Vodka RDNA est disponible sur le dépôt officiel :
 
 https://github.com/VGLALALA/vodka-rdna/
 
-2. Configurer Vodka RDNA
+**Important :** ce dépôt contient les sources du projet et non un programme Windows compilé prêt à installer. Il n'est pas nécessaire de télécharger ou d'installer ce dépôt séparément pour utiliser cette extension.
 
-Lancez votre installation fonctionnelle de Vodka RDNA et configurez votre jeu.
+La version compilée de Vodka RDNA est directement intégrée à la distribution de ce projet. L'utilisateur n'a donc aucune manipulation supplémentaire à effectuer pour récupérer Vodka RDNA.
+
+### 2. Configurer Vodka RDNA
+
+Lancez Vodka RDNA et configurez votre jeu.
 
 Vérifiez que les composants AMD FidelityFX sont installés.
 
 Fermez ensuite complètement Vodka RDNA.
 
-3. Télécharger l'outil XeFG
+### 3. Télécharger l'outil XeFG
 
 Rendez-vous sur la page des versions :
 
@@ -56,39 +60,39 @@ https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
 
 Téléchargez l'archive :
 
-Vodka-RDNA-XeFG-x4-FR-EN.zip
+`Vodka-RDNA-XeFG-x4-FR-EN.zip`
 
 Extrayez-la dans un dossier indépendant, en dehors du dossier du jeu et de celui de Vodka RDNA.
 
-4. Installer le profil
+### 4. Installer le profil
 
 Lancez :
 
-Vodka-RDNA-x4.exe
+`Vodka-RDNA-x4.exe`
 
-L'utilitaire recherche la configuration existante de Vodka RDNA.
+L'utilitaire recherche automatiquement l'installation existante de Vodka RDNA.
 
-Vérifiez que le bon dossier est sélectionné, puis cliquez sur Installer ×4.
+Vérifiez que le bon dossier est sélectionné, puis cliquez sur **Installer ×4**.
 
-L'utilitaire installe et configure automatiquement les fichiers nécessaires.
+L'utilitaire installe et configure automatiquement les fichiers nécessaires au profil XeFG.
 
-5. Utilisation
+### 5. Utilisation
 
 Conservez le Frame Generation AMD FSR en ×2 dans Vodka RDNA.
 
 OptiScaler transmet ensuite la demande de génération d'images à XeFG.
 
-Après avoir lancé une partie, revenez dans l'utilitaire et cliquez sur Vérifier pour consulter les journaux et contrôler si XeFG ×4 a bien été activé.
+Après avoir lancé une partie, revenez dans l'utilitaire et cliquez sur **Vérifier** pour consulter les journaux et contrôler si XeFG ×4 a bien été activé.
 
-Restauration
+### Restauration
 
 L'installation effectue des sauvegardes des fichiers concernés.
 
 Pour revenir à la configuration précédente :
 
-Fermez le jeu et Vodka RDNA.
-Ouvrez l'utilitaire.
-Cliquez sur Restaurer.
+1. Fermez le jeu et Vodka RDNA.
+2. Ouvrez l'utilitaire.
+3. Cliquez sur **Restaurer**.
 
 Les fichiers originaux sont restaurés lorsque leur état correspond aux contrôles de sauvegarde.
 
