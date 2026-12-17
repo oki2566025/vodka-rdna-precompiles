@@ -25,13 +25,7 @@ Sur une RX 7900 XTX (architecture RDNA 3), le jeu démarre, compile tous ses sha
 
 Démarrage rapide
 
-1. Télécharger vodka-rdna-win64.zip depuis la dernière version disponible (https://github.com/VGLALALA/vodka-rdna/
-
-#autre version qui fonctionne ici 
-
-https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
-
-releases) et extraire son contenu dans un dossier dédié, situé en dehors du dossier du jeu.Pour vérifier le téléchargement, comparer le résultat de la commande suivante avec le fichier SHA256SUMS.txt de la même version :
+1. Télécharger vodka-rdna-win64.zip depuis la dernière version disponible (https://github.com/VGLALALA/vodka-rdna/releases) et extraire son contenu dans un dossier dédié, situé en dehors du dossier du jeu.Pour vérifier le téléchargement, comparer le résultat de la commande suivante avec le fichier SHA256SUMS.txt de la même version :
    powershell
 Get-FileHash -Algorithm SHA256 .\vodka-rdna-win64.zip
 
