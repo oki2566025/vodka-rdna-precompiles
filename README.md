@@ -27,7 +27,7 @@ Démarrage rapide
 
 1. Télécharger vodka-rdna-win64.zip depuis la dernière version disponible (https://github.com/VGLALALA/vodka-rdna/
 
-#Contre version qui fonctionne ici 
+#autre version qui fonctionne ici 
 
 https://github.com/franforloic93-code/Vodka-RDNA-XeFG-x4x6/releases/tag/v1.1.0
 
